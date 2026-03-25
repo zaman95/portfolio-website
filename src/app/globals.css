@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0f0f0f;
+  --color-foreground: #ffffff;
+  --color-muted: #838998;
+  --color-brand: #66d9ed;
+  --color-accent-magenta: #DF058D;
+  --color-accent-blue: #2C49D8;
+  --color-accent-yellow: #FF6B2B;
+  --color-accent-violet: #9440e8;
+
+  --font-sans: var(--font-poppins);
+  --font-mono: var(--font-roboto-mono);
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Utilities */
+@utility text-balance {
+  text-wrap: balance;
+}
+
+/* Gradient Utilities for Underlines */
+@utility bg-gradient-magenta {
+  background: linear-gradient(65deg, var(--color-accent-magenta) 0%, var(--color-accent-magenta) 100%, rgba(255, 209, 0, 0) 100%);
+}
+@utility bg-gradient-blue {
+  background: linear-gradient(65deg, var(--color-accent-blue) 0%, var(--color-accent-blue) 100%, rgba(255, 209, 0, 0) 100%);
+}
+@utility bg-gradient-yellow {
+  background: linear-gradient(65deg, var(--color-accent-yellow) 0%, var(--color-accent-yellow) 100%, rgba(255, 209, 0, 0) 100%);
+}
+@utility bg-gradient-violet {
+  background: linear-gradient(65deg, var(--color-accent-violet) 0%, var(--color-accent-violet) 100%, rgba(255, 209, 0, 0) 100%);
+}
