@@ -17,17 +17,17 @@ const robotoMono = Roboto_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Tamal Sen - Software Engineer, Front-end & App Developer",
+  title: "Zaman Iqbal - Senior Software Engineer | Frontend & Apps",
   description:
-    "Developer devoted to creating great web experiences focused on React, NextJS and Flutter based in Bangladesh, meet Tamal Sen",
+    "Senior Software Engineer building scalable web applications across healthcare, enterprise SaaS, and e-commerce.",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://tamalsen.dev/",
-    title: "Tamal Sen - Software Engineer, Front-end & App Developer",
+    url: "https://github.com/zaman95",
+    title: "Zaman Iqbal - Senior Software Engineer | Frontend & Apps",
     description:
-      "Developer devoted to creating great web experiences focused on React, NextJS and Flutter based in Bangladesh, meet Tamal Sen",
-    siteName: "Tamal Sen",
+      "Senior Software Engineer building scalable web applications across healthcare, enterprise SaaS, and e-commerce.",
+    siteName: "Zaman Iqbal",
   },
 };
 

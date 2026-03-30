@@ -7,7 +7,7 @@ export default function Footer() {
                 <p className="text-[15px] max-w-md mx-auto">
                     © {new Date().getFullYear()}. Made with passion by{" "}
                     <Link href="/" className="hover:text-[var(--color-brand)] transition-colors">
-                        Tamal Sen
+                        Zaman Iqbal
                     </Link>
                     .
                     <br /> All right reserved.

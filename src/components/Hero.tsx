@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import FeaturedCarousel from "./FeaturedCarousel";
+import TechStackCarousel from "./TechStackCarousel";
 
 export default function Hero() {
     const scrollToExpertise = () => {
@@ -21,7 +21,7 @@ export default function Hero() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8 }}
                 >
-                    Tamal Sen
+                    Zaman Iqbal
                     {/* Animated Blob/Circle */}
                     <motion.div
                         className="absolute -right-6 md:-right-12 -top-2 md:-top-6 w-12 h-12 md:w-20 md:h-20 rounded-full bg-[var(--color-brand)] opacity-80 mix-blend-screen -z-10"
@@ -44,7 +44,7 @@ export default function Hero() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.2 }}
                 >
-                    Software Engineer, Front end & App Developer.
+                    Senior Software Engineer | Frontend Systems & Scalable Apps.
                 </motion.h4>
 
                 {/* Featured In */}
@@ -55,9 +55,9 @@ export default function Hero() {
                     transition={{ duration: 1, delay: 0.6 }}
                 >
                     <p className="text-sm font-semibold uppercase tracking-widest text-[#838998] mb-8">
-                        As featured in
+                        What I Use to Build Stuff
                     </p>
-                    <FeaturedCarousel />
+                    <TechStackCarousel />
                 </motion.div>
             </div>
 

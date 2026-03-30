@@ -38,7 +38,7 @@ export default function Navbar() {
                 {/* Logo */}
                 <Link href="/" className="flex items-center">
                     <span className="font-bold text-2xl tracking-tighter">
-                        Tamal Sen
+                        Zaman Iqbal
                     </span>
                 </Link>
 
